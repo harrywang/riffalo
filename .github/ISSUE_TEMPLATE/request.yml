@@ -1,0 +1,17 @@
+name: Request a feature
+description: Tell me what you'd like Riffalo to do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+      description: One request per issue. 中文也可以。
+      placeholder: When I practise a solo, I want the speed to go up a little after each loop.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: Another app, by hand, or not at all.
